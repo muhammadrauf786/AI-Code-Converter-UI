@@ -1,0 +1,18 @@
+{
+  "name": "ai-code-converter-ui",
+  "version": "1.0.0",
+  "description": "Day 095 - AI Code Converter UI",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "openai": "^6.49.0"
+  }
+}
