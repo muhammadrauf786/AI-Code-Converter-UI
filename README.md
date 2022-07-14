@@ -1,4 +1,4 @@
-# Day 095 - AI Code Converter UI
+# AI Code Converter UI
 
 A developer productivity tool that translates code between popular programming languages using idiomatic paradigms (not just a literal translation). 
 

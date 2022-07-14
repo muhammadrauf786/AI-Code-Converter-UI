@@ -1,6 +1,6 @@
 # Product Requirements Document (PRD)
 
-**Project Title:** Day 095 - AI Code Converter UI
+**Project Title:** AI Code Converter UI
 **Category:** Vanilla JS & Node.js - AI Frontend/Backend Utilities
 **Target Audience:** Polyglot Developers, Students.
 
@@ -20,8 +20,8 @@ A dual-pane code editor web interface. The user pastes code in Language A (e.g.,
 
 ### 3.1 Required Directory Structure
 ```text
-Day_095_AI_Code_Converter_UI/
-├── Day_095_AI_Code_Converter_UI_PRD.md
+AI_Code_Converter_UI/
+├── AI_Code_Converter_UI_PRD.md
 ├── README.md
 ├── package.json
 ├── .gitignore
