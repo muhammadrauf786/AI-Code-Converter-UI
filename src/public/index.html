@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Code Converter UI</title>
+  
+  <!-- Prism.js CSS (Tomorrow Night Theme) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="app-wrapper">
+    <header class="app-header">
+      <div class="header-left">
+        <h1>Code Converter</h1>
+        <p>Translate code instantly with idiomatic patterns.</p>
+      </div>
+      <div class="header-right">
+        <select id="targetLanguage">
+          <option value="javascript">JavaScript</option>
+          <option value="python">Python</option>
+          <option value="go">Go</option>
+          <option value="rust">Rust</option>
+          <option value="java">Java</option>
+          <option value="cpp">C++</option>
+          <option value="csharp">C#</option>
+          <option value="php">PHP</option>
+        </select>
+        <button id="convertBtn" class="primary-btn">
+          <span class="btn-text">Convert</span>
+          <span class="loader hidden"></span>
+        </button>
+      </div>
+    </header>
+
+    <div id="errorMsg" class="error-msg hidden"></div>
+
+    <main class="editor-container">
+      
+      <!-- Left Pane: Input -->
+      <div class="pane input-pane">
+        <div class="pane-header">
+          <span>Source Code</span>
+          <span id="charCount" class="char-count">0 / 5000</span>
+        </div>
+        <div class="editor-wrap">
+          <textarea id="sourceCode" spellcheck="false" placeholder="Paste your source code here..."></textarea>
+        </div>
+      </div>
+
+      <!-- Right Pane: Output -->
+      <div class="pane output-pane">
+        <div class="pane-header">
+          <span>Converted Code</span>
+          <button id="copyBtn" class="icon-btn" disabled title="Copy to clipboard">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          </button>
+        </div>
+        <div class="editor-wrap">
+          <pre id="outputPre"><code id="outputCode" class="language-javascript"></code></pre>
+          <div id="placeholder" class="placeholder">Converted code will appear here.</div>
+        </div>
+      </div>
+
+    </main>
+
+    <div id="toast" class="toast hidden">Copied to clipboard!</div>
+  </div>
+
+  <!-- Prism.js Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-go.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-rust.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-java.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-c.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+  
+  <script src="app.js"></script>
+</body>
+</html>
